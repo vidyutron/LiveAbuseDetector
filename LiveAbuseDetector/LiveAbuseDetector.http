@@ -1,0 +1,6 @@
+@LiveAbuseDetector_HostAddress = http://localhost:5138
+
+GET {{LiveAbuseDetector_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
